@@ -75,6 +75,8 @@ repobar cache status --json
 
 The [CLI reference](docs/cli.md) covers authentication, repositories, local Git actions, caches, archives, settings, and output formats.
 
+The [Rust CLI](rust-cli/README.md) provides a separate `repobar-rs` command for read-only GitHub.com repository, issue, pull request, workflow run, and release summaries.
+
 ## Documentation
 
 - [Original product specification](docs/spec.md)
